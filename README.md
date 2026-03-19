@@ -18,6 +18,20 @@ This project implements JWT-based authentication and role-based authorization us
 - SQLite
 - bcrypt
 
+## 📸 Screenshots
+
+### Register API
+![Register](screenshots/register.png)
+
+### Login API
+![Login](screenshots/login.png)
+
+### Profile API
+![Profile](screenshots/profile.png)
+
+### Admin API
+![Admin](screenshots/admin.png)
+
 ## ▶️ How to Run
 1. Install dependencies:
    pip install flask flask-jwt-extended bcrypt
